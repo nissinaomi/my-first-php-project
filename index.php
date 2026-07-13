@@ -1,3 +1,5 @@
 <?php
-echo "Hello ApexPlanet!";
+include "db.php";
+
+echo "<h2>Database Connected Successfully!</h2>";
 ?>
